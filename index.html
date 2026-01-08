@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Form</title>
+</head>
+<body>
+    <div class="container">
+       <div>
+        <h1>Request a free trial</h1>
+       </div> 
+          <form action="/submit" method="post">
+            <!--Name Field-->
+            <div class="form-a">
+                <label for="name"> Name </label>
+                <div class="sub-form">
+                    <input type="text" id="fName" required>
+                    <!-- <label for="first">First</label> -->
+                    <input type="text" id="lName" required>
+                    <!-- <label for="last">Last</label> -->
+                </div>
+            </div>
+
+            <!--Email Field-->
+            <div class="form-b">
+                <label for="email"> Email </label>
+                <div class="sub-form">
+                    <input type="email" id="email" required>
+                </div>
+            </div>
+
+            <!--Company Field-->
+            <div class="form-c">
+                <label for="email"> Company Name </label>
+                <div class="sub-form">
+                    <input type="companyName" id="companyName" required>
+                </div>
+            </div>
+
+            <!-- Company Address -->
+             <div class="form-d">
+                <h2> Company Address </h2>
+                <div class="sub-form">
+                    <input type="companyAddress" id="companyAddress" required>
+                    <label for="address">Street Address</label>
+                </div>
+            </div>
+
+            <div class="form-d"
+          </form>
+    </div>
+</body>
+</html>
